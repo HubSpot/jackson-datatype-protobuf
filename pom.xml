@@ -23,7 +23,7 @@
     <basepom.check.skip-spotbugs>true</basepom.check.skip-spotbugs>
 
     <dep.jackson.version>2.21.0</dep.jackson.version>
-    <dep.jackson3.version>3.0.3</dep.jackson3.version>
+    <dep.jackson3.version>3.1.10</dep.jackson3.version>
     <dep.javax-validation.version>2.0.1.Final</dep.javax-validation.version>
     <dep.protobuf-java.version>4.28.3</dep.protobuf-java.version>
     <dep.protoc.version>${dep.protobuf-java.version}</dep.protoc.version>
